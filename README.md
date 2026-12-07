@@ -16,7 +16,7 @@ AI / ML Builder (Sadly half a vibe coder)
 
 - 🎓 Pursuing my **Master of Data Science (MDS)** at the **University of British Columbia** 
 - 🔬 Focused on **statistical modeling, machine learning, game-tree search, and real-time 3D rendering**
-- 🛠️ Outside of ML pipelines, I enjoy building self-hosted Linux/OpenWrt networking infrastructure and tinkering with hardware
+- 🛠️ Outside of ML pipelines, I enjoy tinkering with hardware, such as building self-hosted Linux/OpenWrt networking infrastructure
 
 ---
 
