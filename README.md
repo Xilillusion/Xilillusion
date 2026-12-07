@@ -60,13 +60,3 @@ AI / ML Builder (Sadly not a vibe coder)
 | **[Vectorized Wordle Solver](https://github.com/xilillusion)** | High-throughput solver suite leveraging precomputed NumPy feedback matrices, Shannon entropy maximization, two-step beam-search lookahead, and compiled JSON decision trees. | `Python` `NumPy` `Information Theory` |
 | **[PixelWriter](https://xilillusion.github.io/PixelWriter/index.html)** | Browser utility that encodes TXT, PDF, and Markdown notes into ultra-dense 1-bit monochrome PNG grids (down to 5×5 pixel glyphs). | `JavaScript` `HTML5 Canvas` |
 | **[Minecraft BE Totem Maker](https://xilillusion.github.io/Minecraft-BE-Totem-Maker/)** | In-browser generator that converts 2D images or 64×64 / 128×128 player skins with built-in cropping and unique UUIDs into importable `.mcpack` Totem of Undying resource packs for Minecraft Bedrock Edition. | `JavaScript` `HTML5 Canvas` |
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xilillusion&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-
-</div>
