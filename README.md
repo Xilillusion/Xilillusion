@@ -24,14 +24,14 @@ AI / ML Builder (Sadly half a vibe coder)
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[NoLovePDF](https://nolovepdf.pages.dev/)** | Zero-ad, 100% client-side PDF utility built as a satire of iLovePDF—all processing runs locally in the browser with no uploads (*No Love. No Ads. No Uploads.*). | `React` `Vite` `pdf-lib` `PDF.js` |
-| **[Dibella's Wardrobe](https://github.com/Xilillusion/Dibellas-Wardrobe)** | Standalone 3D NIF viewer featuring custom GLSL shaders, Mod Organizer 2 VFS integration, and real-time CBPC and SMP physics simulation. | `Python` `PySide6` `OpenGL` `GLSL` |
-| **[AutomataDesk](https://github.com/Xilillusion/AutomataDesk)** | Interactive cellular automata simulator supporting custom rules, canvas zooming, and optimized rendering for large grids. | `Python` `PySide6` `Pygame` |
 | **Game-Tree & RL Solvers** | Algorithmic search engines implementing bitboards, Zobrist hashing, transposition tables, Alpha-Beta Negamax, MCTS, and DQN across [Connect 4](https://github.com/Xilillusion/Connect-4-Negamax-Solver), [Gomoku](https://github.com/Xilillusion/Gomoku-Negamax-Solver), and [Blackjack](https://github.com/Xilillusion/Blackjack-Deep-Q-Networks). | `Python` `PyTorch` `NumPy` |
 | **[Vectorized Wordle Solver](https://github.com/Xilillusion/Wordle-Solver)** | High-throughput solver suite leveraging precomputed NumPy feedback matrices, Shannon entropy maximization, two-step beam-search lookahead, and compiled JSON decision trees (also available as a [Web App](https://github.com/Xilillusion/Wordle-Solver-Web)). | `Python` `NumPy` `JavaScript` |
+| **[Dibella's Wardrobe](https://github.com/Xilillusion/Dibellas-Wardrobe)** | Standalone 3D NIF viewer featuring custom GLSL shaders, Mod Organizer 2 VFS integration, and real-time CBPC and SMP physics simulation. | `Python` `PySide6` `OpenGL` `GLSL` |
+| **[Tea Category Prediction](https://github.com/UBC-MDS-2026-27/DSCI-522-Predicting-tea-category-from-its-caffeine-level)** | Reproducible data science workflow predicting tea category from caffeine levels, containerized and automated with CI/CD pipelines. | `Python` `Docker` `GNU Make` `Quarto` |
+| **[AutomataDesk](https://github.com/Xilillusion/AutomataDesk)** | Interactive cellular automata simulator supporting custom rules, canvas zooming, and optimized rendering for large grids. | `Python` `PySide6` `Pygame` |
+| **[NoLovePDF](https://nolovepdf.pages.dev/)** | Zero-ad, 100% client-side PDF utility built as a satire of iLovePDF—all processing runs locally in the browser with no uploads (*No Love. No Ads. No Uploads.*). | `React` `Vite` `pdf-lib` `PDF.js` |
 | **[PixelWriter](https://xilillusion.github.io/PixelWriter/index.html)** | Browser utility that encodes TXT, PDF, and Markdown notes into ultra-dense 1-bit monochrome PNG grids (down to 5×5 pixel glyphs). | `JavaScript` `HTML5 Canvas` |
 | **[Minecraft Totem Maker](https://xilillusion.github.io/Minecraft-Totem-Maker/)** | In-browser generator that converts 2D images or 64×64 / 128×128 player skins with built-in cropping and unique UUIDs into importable `.mcpack` Totem of Undying resource packs for Minecraft Bedrock Edition. | `JavaScript` `HTML5 Canvas` |
-| **[Tea Category Prediction](https://github.com/UBC-MDS-2026-27/DSCI-522-Predicting-tea-category-from-its-caffeine-level)** | Reproducible data science workflow predicting tea category from caffeine levels, containerized and automated with CI/CD pipelines. | `Python` `Docker` `GNU Make` `Quarto` |
 
 ---
 
